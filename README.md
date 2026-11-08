@@ -7,7 +7,7 @@ Master 1 student in **Data Science & Engineering** and graduate of the **Licence
 ## 🚀 Projects
 
 - 🗄️ **Data Migration**: a pipeline-based product that helps Moroccan SMEs migrate and clean their legacy data
-- 🎙️ **VoiceExcel**: (https://github.com/marou-is/VoiceExcel): a Python tool that listens to spoken instructions and converts them into VBA code, executed directly in your Excel sheet
+- 🎙️ **VoiceExcel**: a Python tool that listens to spoken instructions and converts them into VBA code, executed directly in your Excel sheet
 - 🧠 **Text Classification**: NLP experiments and models
 
 ## 🛠️ Also
